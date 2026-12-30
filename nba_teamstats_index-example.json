@@ -1,0 +1,42 @@
+{
+    "DEN": {
+        "wincount": 28,
+        "losscount": 2
+    },
+    "MIN": {
+        "losscount": 16,
+        "wincount": 15
+    },
+    "OKC": {
+        "losscount": 1,
+        "wincount": 30
+    },
+    "POR": {
+        "losscount": 30,
+        "wincount": 3
+    },
+    "UTA": {
+        "losscount": 26,
+        "wincount": 3
+    },
+    "GSW": {
+        "losscount": 9,
+        "wincount": 19
+    },
+    "LAC": {
+        "losscount": 14,
+        "wincount": 17
+    },
+    "LAL": {
+        "losscount": 8,
+        "wincount": 25
+    },
+    "PHX": {
+        "losscount": 29,
+        "wincount": 5
+    },
+    "SAC": {
+        "losscount": 20,
+        "wincount": 10
+    }
+}
